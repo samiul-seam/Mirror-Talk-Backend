@@ -1,8 +1,35 @@
-venv/
+# Python bytecode and tooling
 __pycache__/
-*.pyc
-db.sqlite3
+*.py[cod]
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
 
-.env
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local Django data and generated files
+*.sqlite3
+*.sqlite3-*
 media/
+staticfiles/
+chroma_data/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Frontend is maintained as its own Git repository
+Frontend/
